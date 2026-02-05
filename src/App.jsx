@@ -1,17 +1,19 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+// import reactLogo from './assets/react.svg'
+// import viteLogo from '/vite.svg'
 import './App.css'
-import Payments from './components/Payments'
+import PaymentCard from './components/PaymentCard'
+import Second from './components/Second'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-      <div>
-       <Payments/>
-      </div>
+    <div className="main">
+       <PaymentCard/>
+       <Second/>
+    </div>
       
     </>
   )
